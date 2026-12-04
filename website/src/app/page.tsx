@@ -1,5 +1,5 @@
 export default function Home() {
- const downloadUrl = "https://github.com/balram-001/ASTRA-OS/releases/download/v0.1.0/astra-os_0.1.0_x64-setup.exe";
+ const downloadUrl = "https://github.com/balram-001/ASTRA-OS/releases/download/v0.1.1/astra-os_0.1.1_x64-setup.exe";
 
   return (
     <div className="min-h-screen bg-[#090d16] text-white selection:bg-emerald-500 selection:text-black">
